@@ -24,7 +24,7 @@ var builder = WebApplication.CreateBuilder(args);
 // ✅ CORS – allow frontend app
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("AngularApp", policy =>
+    options.AddPolicy("ReactApp", policy =>
     {
         policy.WithOrigins(
             "http://localhost:4200",                   // local dev

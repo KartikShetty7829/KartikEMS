@@ -24,7 +24,7 @@ builder.Services.AddSwaggerGen();
 // CORS policy for Angular frontend
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("AngularApp", policy =>
+    options.AddPolicy("ReactApp", policy =>
     {
         policy.WithOrigins(
             "http://localhost:4200",                   // Angular local dev server
